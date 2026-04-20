@@ -1,0 +1,39 @@
+PART 1: Create Cloud SQL Instance
+Go to Navigation Menu (☰) → SQL
+Click Create Instance
+Choose: ✅ MySQL
+Fill EXACT values:
+Instance ID: mysql-instance
+Password: set anything (remember it!)
+Region: same as your VPC/VM (e.g., us-central1)
+🔸 Configuration (IMPORTANT)
+
+Click Customize your instance (or expand settings):
+
+Machine type: keep default (or small for lab)
+Storage: default is fine
+Availability:
+👉 Choose Zonal (lab safe option)
+🔸 Connectivity (IMPORTANT)
+Public IP: Keep enabled (lab usually expects easy access)
+Private IP: optional unless asked
+
+👉 Click Create Instance
+
+⏳ Wait 3–5 minutes (don’t panic)
+
+🔹 PART 2: Create Database
+Open your instance
+Go to Databases tab
+Click Create Database
+Database name: app-db
+
+✔️ Done
+
+🔹 PART 3: Create User
+Go to Users tab
+Click Add user account
+Username: app-user
+Password: anything
+
+✔️ Done
